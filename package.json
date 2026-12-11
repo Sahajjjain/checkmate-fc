@@ -1,0 +1,14 @@
+{
+  "name": "checkmate-fc",
+  "version": "5.0.0",
+  "private": true,
+  "description": "CHECKMATE FC EGO Arena \u2014 chess-inspired tactical football",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node start-server.js",
+    "test": "node test.js && node arena-test.js && node world-test.js && node ego-test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
